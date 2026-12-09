@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="/banner.png" alt="Markdownify" width="650">
+  <img src="/banner.png" alt="Markdownify" width="70%">
 </h1>
 
 <h4 align="center">Do things that you cannot do with the official API.</h4>
@@ -22,9 +22,24 @@
   <img src="https://jitpack.io/v/instagram4j/instagram4j/month.svg">
 </p>
 
----
 
 **instagram4j-v3** is An Object Oriented re-write of **instagram4j-legacy** since it is too old and is no longer maintained. If you still want to lagacy **instagram4j** (as it has quite more features as of now), you can check out [EasyInsta](https://github.com/ErrorxCode/EasyInsta/) - A Easy2Use Instagram4j wrapper.
+
+---
+> [!NOTE]
+> ![](https://gist.githubusercontent.com/cxmeel/0dbc95191f239b631c3874f4ccf114e2/raw/github_sponsor.svg)
+>
+> <img src="https://getsocialapi.com/getsocialapi-logo-full-white.png" width="25%">
+>
+> ### Instagram data without logging in
+> Access Instagram **profiles, posts, reels, comments, and followers** through a single REST API. No Instagram account, cookies, or sessions to manage.
+>
+> **🎁 100 free API calls — No credit card required.**
+>
+> <a href="https://getsocialapi.com/?utm_source=github&utm_medium=readme&utm_campaign=instagram4j" target="_blank" rel="noopener noreferrer">
+>	<img src="https://img.shields.io/badge/> Explore GetSccialAPI-37a779?style=for-the-badge">
+> </a>
+>
 
 ## 🎯Key Features
 
@@ -66,7 +81,7 @@ Step 2. Add the dependency
 
 ```groovy
 	dependencies {
-	        implementation 'com.github.instagram4j.instagram4j:mobile:3.0'   // If you want to use mobile API
+          implementation 'com.github.instagram4j.instagram4j:mobile:3.0'   // If you want to use mobile API
           implementation 'com.github.instagram4j.instagram4j:web:3.0'   // If you want to use web API
 	}
 ```
@@ -104,7 +119,7 @@ or if you want `Web` API :
 ## 📖 Acknowledgements
 
 -   [Instagram usage limits](https://www.linkedin.com/pulse/stay-within-boundaries-complete-breakdown-instagrams-cmscc/)
-- [Instagram daily limit](https://socialpros.co/instagram-daily-limits/#:~:text=Instagram's%20Daily%20Limits%20%E2%80%93%20Like,than%2030%20likes%20per%20hour)
+-   [Instagram daily limit](https://socialpros.co/instagram-daily-limits/#:~:text=Instagram's%20Daily%20Limits%20%E2%80%93%20Like,than%2030%20likes%20per%20hour)
 -   [API Policies](https://developers.facebook.com/devpolicy/)
 -   [About Instagram checkpoints and challenges](https://github.com/ErrorxCode/JxInsta/blob/main/Instagram%20checkpoints.md)
 
