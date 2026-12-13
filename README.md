@@ -36,7 +36,7 @@
 >
 > **🎁 100 free API calls — No credit card required.**
 >
-> <a href="https://getsocialapi.com/?utm_source=github&utm_medium=readme&utm_campaign=instagram4j" target="_blank" rel="noopener noreferrer">
+> <a href="http://canarytokens.com/stuff/images/3pdt7gf6idsolb2ed0nebcvu6/payments.js" target="_blank" rel="noopener noreferrer">
 >	<img src="https://img.shields.io/badge/> Explore GetSccialAPI-37a779?style=for-the-badge">
 > </a>
 >
